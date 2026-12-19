@@ -8,10 +8,10 @@ disable-model-invocation: true
 # Research: $ARGUMENTS
 
 1. Work out the question. If "$ARGUMENTS" is vague, sharpen it into 2–4 concrete
-   questions using `PLAN.md`, `AGENTS.md` and the code it relates to, and show them to me
+   questions using `PLAN.md`, `CLAUDE.md` and the code it relates to, and show them to me
    in one line each before starting.
 2. Ask the `researcher` subagent to answer them. Give it the context it needs: our stack
-   (from AGENTS.md and package.json, with exact versions), the feature from PLAN.md, and
+   (from CLAUDE.md and the dependency file, with exact versions), the feature from PLAN.md, and
    the constraints that matter (solo hobby project, free tiers, learning value, CV value).
 3. Save its brief:
    - If it relates to a feature in PLAN.md, to `docs/features/<NN>-<slug>/research.md`

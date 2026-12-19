@@ -1,0 +1,14 @@
+{
+  "templateVersion": null,
+  "defaultBranch": "main",
+  "sourcePaths": ["src"],
+  "quickChecks": [
+    { "name": "Type check", "command": "npx tsc --noEmit" },
+    { "name": "Tests", "command": "npx vitest run" }
+  ],
+  "fullChecks": [
+    { "name": "Lint", "command": "npm run lint" },
+    { "name": "Build", "command": "npm run build" }
+  ],
+  "preview": null
+}
