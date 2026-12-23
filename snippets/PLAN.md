@@ -2,7 +2,7 @@
 
 **Goal:** <one or two sentences: what it is, for whom, and what must be great>
 
-Sizes: **S** = 1–2 evenings · **M** = 1–2 weeks of evenings · **L** = several weeks.
+Sizes: **S** = up to a day · **M** = 2–3 days · **L** = longer, so split it.
 
 ## Start here
 
